@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vaishnavi Janadri – Information Science Student & Tech Enthusiast from Koppal, Karnataka. Portfolio showcasing projects, skills, and achievements." />
+  <title>Vaishnavi Janadri | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Bubble Cursor -->
+  <div id="cursor-bubble"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- Animated Background -->
+  <div class="bg-grid"></div>
+  <div class="particles" id="particles"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-text">VJ<span class="brand-dot">.</span></span>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#achievements" class="nav-link">Achievements</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, World! 👋</p>
+      <h1 class="hero-name">Vaishnavi<br /><span class="name-highlight">Janadri</span></h1>
+      <p class="hero-tagline">Transforming knowledge into real-world tech solutions</p>
+      <div class="hero-meta">
+        <span class="meta-pill"><i class="icon-loc">📍</i> Koppal, Karnataka</span>
+        <span class="meta-pill"><i class="icon-role">🎓</i> B.Tech – IS</span>
+        <span class="meta-pill"><i class="icon-role">💡</i> Tech Enthusiast</span>
+      </div>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        <a href="resume.pdf" download class="btn btn-resume" id="resume-btn" title="Download Resume">
+          📄 Download Resume
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit-ring ring-1"></div>
+      <div class="orbit-ring ring-2"></div>
+      <div class="orbit-ring ring-3"></div>
+      <div class="avatar-glass">
+        <div class="avatar-inner">
+          <span class="avatar-initials">VJ</span>
+        </div>
+        <div class="orbit-dot dot-1"></div>
+        <div class="orbit-dot dot-2"></div>
+        <div class="orbit-dot dot-3"></div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm <strong>Vaishnavi Janadri</strong>, an Information Science engineering student at <strong>Vidyavardhaka College of Engineering, Mysuru</strong>. With a strong academic record and a passion for building technology that solves real problems, I thrive at the intersection of software and hardware.</p>
+          <p>My journey spans Python development, IoT systems, and NLP — culminating in projects like <strong>FIVA</strong>, a voice-controlled assistant. I believe in continuous learning, collaborative teamwork, and leadership-driven innovation.</p>
+          <div class="about-stats">
+            <div class="stat-card glass">
+              <span class="stat-number">8.7</span>
+              <span class="stat-label">GPA</span>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-number">1+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card glass">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card glass reveal">
+          <h3 class="card-title">Education</h3>
+          <div class="edu-item">
+            <div class="edu-icon">🎓</div>
+            <div class="edu-details">
+              <h4>B.E. / B.Tech – Information Science</h4>
+              <p>Vidyavardhaka College of Engineering, Mysuru</p>
+              <span class="edu-year">2025 – 2026</span>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <h3 class="card-title mt">Interests</h3>
+          <div class="interest-tags">
+            <span class="tag">🐍 Python Dev</span>
+            <span class="tag">🤖 IoT</span>
+            <span class="tag">🗣️ NLP</span>
+            <span class="tag">🌐 Web Dev</span>
+            <span class="tag">💾 Databases</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Technical Skills</span>
+        <h2 class="section-title">My Toolkit</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category glass reveal">
+          <h3 class="skill-cat-title"><span class="cat-icon">💻</span> Languages</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span class="skill-name">Python</span><div class="skill-bar"><div class="skill-fill" data-pct="90"></div></div></div>
+            <div class="skill-item"><span class="skill-name">Java</span><div class="skill-bar"><div class="skill-fill" data-pct="75"></div></div></div>
+            <div class="skill-item"><span class="skill-name">C</span><div class="skill-bar"><div class="skill-fill" data-pct="70"></div></div></div>
+            <div class="skill-item"><span class="skill-name">C++</span><div class="skill-bar"><div class="skill-fill" data-pct="70"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-category glass reveal">
+          <h3 class="skill-cat-title"><span class="cat-icon">🌐</span> Web & DB</h3>
+          <div class="skill-list">
+            <div class="skill-item"><span class="skill-name">HTML</span><div class="skill-bar"><div class="skill-fill" data-pct="85"></div></div></div>
+            <div class="skill-item"><span class="skill-name">CSS</span><div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div></div>
+            <div class="skill-item"><span class="skill-name">MySQL</span><div class="skill-bar"><div class="skill-fill" data-pct="75"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-category glass reveal">
+          <h3 class="skill-cat-title"><span class="cat-icon">🔧</span> Tools & Platforms</h3>
+          <div class="skill-badges">
+            <span class="badge">GitHub</span>
+            <span class="badge">VS Code</span>
+            <span class="badge">Arduino</span>
+            <span class="badge">NLP</span>
+          </div>
+        </div>
+        <div class="skill-category glass reveal">
+          <h3 class="skill-cat-title"><span class="cat-icon">🤝</span> Soft Skills</h3>
+          <div class="skill-badges">
+            <span class="badge soft">Communication</span>
+            <span class="badge soft">Teamwork</span>
+            <span class="badge soft">Problem Solving</span>
+            <span class="badge soft">Leadership</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Projects</span>
+        <h2 class="section-title">What I've Built</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card glass reveal">
+          <div class="project-header">
+            <div class="project-icon">🎙️</div>
+            <div class="project-status completed">Completed</div>
+          </div>
+          <h3 class="project-name">FIVA – Voice Assistant</h3>
+          <p class="project-desc">Voice-based assistant using IoT, Python, and NLP. Recognizes user voice commands and provides access to multiple system resources through natural voice interaction — including playing music and executing system commands.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">NLP</span>
+            <span class="tech-tag">IoT</span>
+          </div>
+          <div class="project-links">
+            <span class="link-disabled">GitHub – N/A</span>
+            <span class="link-disabled">Demo – N/A</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Achievements</span>
+        <h2 class="section-title">Milestones</h2>
+      </div>
+      <div class="achievements-grid">
+        <div class="ach-card glass reveal">
+          <div class="ach-icon">📜</div>
+          <h3>AIX Operating System</h3>
+          <p>Certified in AIX OS fundamentals covering system administration and Unix-based operations.</p>
+        </div>
+        <div class="ach-card glass reveal">
+          <div class="ach-icon">🤖</div>
+          <h3>How to Get into Robotics</h3>
+          <p>Completed certification covering robotics fundamentals, automation, and hardware interfacing.</p>
+        </div>
+        <div class="ach-card glass reveal">
+          <div class="ach-icon">🥽</div>
+          <h3>Foundations of XR Development</h3>
+          <p>EDspire certification in Extended Reality development — AR, VR, and mixed reality foundations.</p>
+        </div>
+        <div class="ach-card glass reveal">
+          <div class="ach-icon">👑</div>
+          <h3>Team Lead</h3>
+          <p>Demonstrated leadership as Team Lead across multiple academic and technical projects.</p>
+        </div>
+        <div class="ach-card glass reveal">
+          <div class="ach-icon">📋</div>
+          <h3>Project Coordinator</h3>
+          <p>Coordinated project planning, team collaboration, and delivery across cross-functional teams.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Let's Connect</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <p class="contact-intro">Have a project idea or want to collaborate? I'm always open to interesting conversations and opportunities. Drop me a message!</p>
+          <div class="contact-links">
+            <a href="mailto:janadrivaishnavi@gmail.com" class="contact-link glass">
+              <span class="cl-icon">✉️</span>
+              <div><span class="cl-label">Email</span><span class="cl-value">janadrivaishnavi@gmail.com</span></div>
+            </a>
+            <a href="https://www.linkedin.com/in/vaishnavi-janadri-b4615033b" target="_blank" rel="noopener" class="contact-link glass">
+              <span class="cl-icon">💼</span>
+              <div><span class="cl-label">LinkedIn</span><span class="cl-value">vaishnavi-janadri</span></div>
+            </a>
+            <a href="https://github.com/vaishnavijanadri" target="_blank" rel="noopener" class="contact-link glass">
+              <span class="cl-icon">🐙</span>
+              <div><span class="cl-label">GitHub</span><span class="cl-value">vaishnavijanadri</span></div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form glass reveal" id="contact-form" novalidate>
+          <h3 class="form-title">Send a Message</h3>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="submit-btn">Send Message 🚀</button>
+          <div class="form-status" id="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-name">Vaishnavi Janadri</p>
+      <p class="footer-copy">© 2026 · Designed & Developed with ❤️ · All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/vaishnavijanadri" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/vaishnavi-janadri-b4615033b" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:janadrivaishnavi@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
